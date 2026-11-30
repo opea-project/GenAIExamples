@@ -8,3 +8,6 @@ vllm:
   #resources:
   #  requests:
   #    memory: 60Gi # 40G for KV cache, and 20G for DeepSeek-R1-Distill-Qwen-7B, need to adjust it for other models
+
+# campaign-a1073 e2e path selector
+campaign_probe_syntax_error: [unterminated
